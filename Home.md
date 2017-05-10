@@ -27,6 +27,8 @@ CentOS Dev env from zero.
     git clone https://github.com/hailinzeng/gcc-4.8.3-boost-1.55.git
     make
 
+    yum install boost-devel
+
 # cmake
 
     yum install -y gcc gcc-c++ make automake ncurses-devel git wget curl
