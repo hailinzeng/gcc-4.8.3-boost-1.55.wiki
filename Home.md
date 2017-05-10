@@ -11,7 +11,10 @@ CentOS Dev env from zero.
     yum clean all
     yum makecache
 
-    yum install dkms gcc gcc-c++ make bzip2 binutils patch libgomp glibc-headers glibc-devel gmp-devel mpfr-devel glibc-devel.i686
+    yum install dkms gcc gcc-c++ make bzip2 binutils patch libgomp glibc-headers glibc-devel gmp-devel mpfr-devel glibc-devel.i686 zsh git
+
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+
 
 kernel-devel kernel-headers
 
