@@ -23,7 +23,7 @@ CentOS Dev env from zero.
 
 # gcc 4.8.3
 
-    yum install dkms gcc gcc-c++ make bzip2 binutils patch libgomp glibc-headers glibc-devel gmp-devel mpfr-devel glibc-devel.i686 
+    yum install dkms gcc gcc-c++ make bzip2 binutils patch libgomp glibc-headers glibc-devel gmp-devel mpfr-devel glibc-devel.i686 bison zlib-devel readline-devel sqlite-devel openssl openssl-devel tcl-devel tk-devel bzip2-devel
     git clone https://github.com/hailinzeng/gcc-4.8.3-boost-1.55.git
     make
 
@@ -34,6 +34,10 @@ CentOS Dev env from zero.
     ./bootstrap
     gmake 
     sudo gmake install
+
+    $ git clone git://github.com/ninja-build/ninja.git && cd ninja
+    $ git checkout release
+
 
 # virtualbox
 
