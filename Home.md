@@ -6,6 +6,8 @@ CentOS Dev env from zero.
 
     vim /etc/sysconfig/network-scripts/ifcfg-eth0 : auto connet
     vim /etc/inittab: boot text mode
+    sudo usermod -aG wheel username
+    visudo
 
 # aliyun repo
 
