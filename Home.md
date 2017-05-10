@@ -15,6 +15,9 @@ CentOS Dev env from zero.
 
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
+    git clone https://github.com/hailinzeng/gcc-4.8.3-boost-1.55.git
+    make
+
 
 kernel-devel kernel-headers
 
