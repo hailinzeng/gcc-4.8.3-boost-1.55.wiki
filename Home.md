@@ -28,6 +28,7 @@ CentOS Dev env from zero.
     make
 
     yum install boost-devel
+    yum install glibc-static zlib-static
 
 # cmake
 
