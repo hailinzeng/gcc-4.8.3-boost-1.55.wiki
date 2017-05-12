@@ -1,12 +1,12 @@
 Welcome to the gcc-4.8.3-boost-1.55 wiki!
 
-CentOS Dev env from zero.
+CentOS Dev env from scratch.
 
-# text mode
+# text mode for remote connection
 
-    vim /etc/sysconfig/network-scripts/ifcfg-eth0 : auto connet
-    vim /etc/inittab: boot text mode
-    sudo usermod -aG wheel username
+    vim /etc/inittab  # set 3 to boot from text mode
+    vim /etc/sysconfig/network-scripts/ifcfg-eth0  # auto connect when boot
+    sudo usermod -aG wheel username # allow sudo
     visudo
 
 # aliyun repo
@@ -23,12 +23,9 @@ CentOS Dev env from zero.
 
 # gcc 4.8.3
 
-    yum install dkms gcc gcc-c++ make bzip2 binutils patch libgomp glibc-headers glibc-devel gmp-devel mpfr-devel glibc-devel.i686 bison zlib-devel readline-devel sqlite-devel openssl openssl-devel tcl-devel tk-devel bzip2-devel
+    yum install gcc gcc-c++ make bzip2 binutils patch dkms libgomp glibc-headers glibc-devel glibc-devel.i686 gmp-devel mpfr-devel bison zlib-devel readline-devel sqlite-devel openssl openssl-devel tcl-devel tk-devel bzip2-devel glibc-static zlib-static
     git clone https://github.com/hailinzeng/gcc-4.8.3-boost-1.55.git
-    make
-
-    yum install boost-devel
-    yum install glibc-static zlib-static
+    make # may clean src folder and rebuild may times
 
     MY_GXX_HOME=~/gcc-4.8.3-boost-1.55/rtf
     export PATH=${MY_GXX_HOME}/bin:${PATH}
@@ -37,21 +34,17 @@ CentOS Dev env from zero.
     export CC=${MY_GXX_HOME}/bin/gcc
     export CXX=${MY_GXX_HOME}/bin/g++
 
+# cmake 3.4 and ninja
 
-
-# cmake
-
-    yum install -y gcc gcc-c++ make automake ncurses-devel git wget curl
+    yum install gcc gcc-c++ make automake ncurses-devel git wget curl
     wget https://cmake.org/files/v3.8/cmake-3.8.1.tar.gz
     ./bootstrap
     gmake 
     sudo gmake install
 
-    $ git clone git://github.com/ninja-build/ninja.git && cd ninja
-    $ git checkout release
+    git clone git://github.com/ninja-build/ninja.git && cd ninja
+    git checkout release
+    cp ninja /usr/local/bin
 
 
 # virtualbox
-
-    kernel-devel kernel-headers
-
