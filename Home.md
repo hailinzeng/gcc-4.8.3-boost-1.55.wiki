@@ -46,5 +46,16 @@ CentOS Dev env from scratch.
     git checkout release
     cp ninja /usr/local/bin
 
+# install python 3.5.2, pip  
+https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos/
+
+    wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tar.xz
+
+# install pip virtualenv
+
+    sudo /usr/local/bin/pip3.5 install virtualenv
+    virtualenv env
+    source env/bin/activate
+    pip install argparse
 
 # virtualbox
