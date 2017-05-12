@@ -30,6 +30,15 @@ CentOS Dev env from zero.
     yum install boost-devel
     yum install glibc-static zlib-static
 
+    MY_GXX_HOME=~/gcc-4.8.3-boost-1.55/rtf
+    export PATH=${MY_GXX_HOME}/bin:${PATH}
+    export LD_LIBRARY_PATH=${MY_GXX_HOME}/lib:${MY_GXX_HOME}/lib64:${LD_LIBRARY_PATH}
+    export LD_RUN_PATH=${MY_GXX_HOME}/lib:${MY_GXX_HOME}/lib64:${LD_LIBRARY_PATH}
+    export CC=${MY_GXX_HOME}/bin/gcc
+    export CXX=${MY_GXX_HOME}/bin/g++
+
+
+
 # cmake
 
     yum install -y gcc gcc-c++ make automake ncurses-devel git wget curl
