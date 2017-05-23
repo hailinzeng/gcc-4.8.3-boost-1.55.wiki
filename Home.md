@@ -62,6 +62,6 @@ https://danieleriksson.net/2017/02/08/how-to-install-latest-python-on-centos/
 # install tmux
   https://gist.github.com/rothgar/cecfbd74597cc35a6018
 
-wget https://github.com/libevent/libevent/releases/download/release-2.1.8-stable/libevent-2.1.8-stable.tar.gz
-tar -zxvf libevent-2.1.8-stable.tar.gz
-./configure --prefix=/usr/local
+    wget https://github.com/libevent/libevent/releases/download/release-2.1.8-stable/libevent-2.1.8-stable.tar.gz
+    tar -zxvf libevent-2.1.8-stable.tar.gz
+    ./configure --prefix=/usr/local
